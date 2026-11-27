@@ -1,0 +1,93 @@
+{
+  "name": "Operation Ember",
+  "code": "OP-EMBER-07",
+  "location": "Plumas National Forest, CA — forest fire mapping",
+  "center": [-121.1000, 39.9500],
+  "zoom": 14.2,
+  "bearing": 0,
+  "base": {
+    "position": [-121.1067, 39.9435],
+    "label": "FOB RIDGELINE"
+  },
+  "areaPolygon": [
+    [-121.1139, 39.9412],
+    [-121.0879, 39.9412],
+    [-121.0879, 39.9582],
+    [-121.1139, 39.9582],
+    [-121.1139, 39.9412]
+  ],
+  "sectors": [],
+  "hotspots": [
+    {
+      "id": "H1",
+      "label": "Fire front — north ridge",
+      "kind": "fire",
+      "position": [-121.1024, 39.9528],
+      "intensity": 0.95
+    },
+    {
+      "id": "H2",
+      "label": "Structure threatened",
+      "kind": "structure",
+      "position": [-121.0959, 39.9466],
+      "intensity": 0.6
+    },
+    {
+      "id": "H3",
+      "label": "Civilian group — 6 pax",
+      "kind": "people",
+      "position": [-121.1065, 39.9493],
+      "intensity": 0.85
+    },
+    {
+      "id": "H4",
+      "label": "Heavy smoke plume",
+      "kind": "smoke",
+      "position": [-121.0932, 39.9538],
+      "intensity": 0.5
+    }
+  ],
+  "drones": [
+    { "id": "d1", "callsign": "HAWK-01",  "position": [-121.1009, 39.9502], "altitudeM": 120, "battery": 86, "heading": 40,  "sector": "", "status": "active", "play": null },
+    { "id": "d2", "callsign": "HAWK-02",  "position": [-121.1050, 39.9477], "altitudeM": 110, "battery": 78, "heading": 210, "sector": "", "status": "active", "play": null },
+    { "id": "d3", "callsign": "HAWK-03",  "position": [-121.0988, 39.9538], "altitudeM": 130, "battery": 91, "heading": 95,  "sector": "", "status": "active", "play": null },
+    { "id": "d4", "callsign": "VIPER-01", "position": [-121.0968, 39.9461], "altitudeM": 100, "battery": 64, "heading": 150, "sector": "", "status": "active", "play": null },
+    { "id": "d5", "callsign": "VIPER-02", "position": [-121.1025, 39.9518], "altitudeM": 140, "battery": 72, "heading": 10,  "sector": "", "status": "active", "play": null },
+    { "id": "d6", "callsign": "VIPER-03", "position": [-121.1080, 39.9488], "altitudeM": 115, "battery": 55, "heading": 300, "sector": "", "status": "hold",   "play": "Hold pattern" },
+    { "id": "d7", "callsign": "EAGLE-01", "position": [-121.0948, 39.9523], "altitudeM": 125, "battery": 88, "heading": 260, "sector": "", "status": "active", "play": null },
+    { "id": "d8", "callsign": "EAGLE-02", "position": [-121.1045, 39.9533], "altitudeM": 105, "battery": 47, "heading": 75,  "sector": "", "status": "active", "play": null },
+    { "id": "d9", "callsign": "OSPREY-01","position": [-121.0983, 39.9456], "altitudeM": 135, "battery": 69, "heading": 190, "sector": "", "status": "active", "play": null },
+    { "id": "d10","callsign": "OSPREY-02","position": [-121.1075, 39.9446], "altitudeM": 95,  "battery": 33, "heading": 45,  "sector": "", "status": "rtb",    "play": "RTB" }
+  ],
+  "model": {
+    "center": [-121.0989, 39.9512],
+    "sizeMeters": 1700,
+    "burnRadiusM": 540,
+    "seed": 7,
+    "version": 7
+  },
+  "stats": {
+    "areaKm2": 6.4,
+    "coveredPct": 62,
+    "dataGb": 128.4,
+    "updatedAgoSec": 42,
+    "startedAt": "06:12",
+    "elapsed": "03:41:22"
+  },
+  "params": {
+    "altitudeM": 120,
+    "speedMps": 12,
+    "spacingM": 60,
+    "ir": true,
+    "lidar": true
+  },
+  "algorithm": "boids",
+  "log": [
+    { "time": "09:52:10", "text": "Photogrammetry v7 fused — 41,208 frames ingested", "tone": "ok" },
+    { "time": "09:51:44", "text": "H1 fire front expanded 120m north in last pass", "tone": "warn" },
+    { "time": "09:50:02", "text": "OSPREY-02 battery 33% — RTB authorized", "tone": "warn" },
+    { "time": "09:48:31", "text": "H3 civilian group visual confirmed by VIPER-02", "tone": "info" },
+    { "time": "09:41:05", "text": "Swarm launched from FOB Ridgeline — 10 airframes", "tone": "ok" },
+    { "time": "06:12:00", "text": "Operation Ember started — Plumas NF forest fire, 6.4 km² AO", "tone": "info" }
+  ]
+}
