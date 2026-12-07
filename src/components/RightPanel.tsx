@@ -13,8 +13,8 @@ const KIND_ICON: Record<string, string> = {
 };
 
 const TABS = [
-  { id: 'plays', label: 'PLAYS', title: 'i) behavior & algorithm selection' },
   { id: 'area', label: 'AREA', title: 'play area editor' },
+  { id: 'plays', label: 'PLAYS', title: 'i) behavior & algorithm selection' },
   { id: 'params', label: 'PARAMS', title: 'ii) parameter setting' },
   { id: 'env', label: 'ENV', title: 'iii) environmental influence' },
   { id: 'leader', label: 'LEADER', title: 'iv) leader selection' },
