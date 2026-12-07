@@ -43,8 +43,8 @@ export default function RightPanel() {
       </div>
 
       <div className="ctl-scroll">
-        {tab === 'plays' && <PlaysSection />}
         {tab === 'area' && <AreaSection />}
+        {tab === 'plays' && <PlaysSection />}
         {tab === 'params' && <ParamsSection />}
         {tab === 'env' && <EnvironmentSection />}
         {tab === 'leader' && <LeaderSection />}
