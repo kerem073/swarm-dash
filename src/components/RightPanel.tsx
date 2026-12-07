@@ -13,8 +13,8 @@ const KIND_ICON: Record<string, string> = {
 };
 
 const TABS = [
-  { id: 'area', label: 'AREA', title: 'play area editor' },
   { id: 'plays', label: 'PLAYS', title: 'i) behavior & algorithm selection' },
+  { id: 'area', label: 'AREA', title: 'play area editor' },
   { id: 'params', label: 'PARAMS', title: 'ii) parameter setting' },
   { id: 'env', label: 'ENV', title: 'iii) environmental influence' },
   { id: 'leader', label: 'LEADER', title: 'iv) leader selection' },
@@ -43,8 +43,8 @@ export default function RightPanel() {
       </div>
 
       <div className="ctl-scroll">
-        {tab === 'area' && <AreaSection />}
         {tab === 'plays' && <PlaysSection />}
+        {tab === 'area' && <AreaSection />}
         {tab === 'params' && <ParamsSection />}
         {tab === 'env' && <EnvironmentSection />}
         {tab === 'leader' && <LeaderSection />}
